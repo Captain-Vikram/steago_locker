@@ -1,0 +1,6 @@
+streamlit
+cryptography
+stegano
+Pillow
+pytest
+numpy
